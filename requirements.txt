@@ -1,0 +1,6 @@
+streamlit
+onnxruntime
+numpy
+pillow
+pandas
+plotly
